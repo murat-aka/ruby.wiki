@@ -23,5 +23,7 @@ https://www.railstutorial.org/book
 * We protected against data loss while enabling collaboration by placing our application source code under version control with Git and pushing the resulting code to a private repository at Bitbucket.
 * We deployed our application to a production environment using Heroku.
 
+### [Previous Chapter]() <-----------> [Next Chapter](https://github.com/murat-aka/ruby1/wiki)
+
 
 
