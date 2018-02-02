@@ -7,7 +7,7 @@ Welcome to the ruby wiki!
 https://www.railstutorial.org/book
 
 
-## Chapter 1
+## Chapter 1: From zero to deploy
 [1.3.4 Hello, world! commit](https://github.com/murat-aka/ruby/commit/c9aeae4667f14050c24cfe9f227b6100225d4c17)
 
 [1.3.4 Hello, world! explanation](https://www.railstutorial.org/book/beginning#sec-hello_world)
