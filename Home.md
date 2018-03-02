@@ -14,6 +14,10 @@ https://www.railstutorial.org/book
 
 [1.5.1 Heroku setup](https://github.com/murat-aka/ruby/commit/a49f0db2dd71c639f96184e3ed12aff1d5e340e2)
 
+Finished App
+
+![hello world!](https://ibin.co/3tUstt2xwDkg.png)
+
 ## 1.6.1 What we learned in this chapter
 
 * Ruby on Rails is a web development framework written in the Ruby programming language.
